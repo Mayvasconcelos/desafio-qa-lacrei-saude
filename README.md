@@ -106,5 +106,6 @@ Durante o desenvolvimento deste desafio, ferramentas de Inteligência Artificial
 * Estruturação da configuração inicial integrando Cypress v16 ao `@badeball/cypress-cucumber-preprocessor` com `esbuild`.
 * Refatoração da leitura de variáveis de ambiente de `Cypress.env()` para a API assíncrona `cy.env()` introduzida no Cypress 16.
 * Revisão da padronização dos cenários Gherkin e boas práticas de encapsulamento de sessão com `cy.session()`.
+* Apoio na estruturação e padronização textual dos cenários Gherkin, relatórios de bugs e sugestões de melhoria documentados no Notion.
 
 Todos os seletores, fluxos de navegação, validações de regras de negócio e execuções foram testados e validados manualmente no ambiente de staging da Lacrei Saúde.
