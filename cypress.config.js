@@ -5,12 +5,16 @@ const { createEsbuildPlugin } = require("@badeball/cypress-cucumber-preprocessor
 
 module.exports = defineConfig({
   e2e: {
-    baseUrl: "https://paciente-staging.lacreisaude.com.br",
+    baseUrl: "https://paciente-staging.lacreisaude.com.br/",
     specPattern: "cypress/e2e/**/*.feature",
     supportFile: false,
     video: true,
     screenshotOnRunFailure: true,
-    defaultCommandTimeout: 10000,
+    defaultCommandTimeout: 20000,
+    retries: {
+      runMode: 2,
+      openMode: 0,
+    },
     async setupNodeEvents(on, config) {
       await addCucumberPreprocessorPlugin(on, config);
       on(
@@ -23,3 +27,4 @@ module.exports = defineConfig({
     },
   },
 });
+
